@@ -1,0 +1,71 @@
+{
+    // ---------- C/C++ + CMake ----------
+    "files.associations": {
+        "*.hpp": "cpp",
+        "*.h": "cpp"
+    },
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureOnOpen": true,
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.cppStandard": "c++20",
+    "files.insertFinalNewline": true,
+    "files.trimTrailingWhitespace": true,
+
+    // ---------- GPL v3 header on new files (psioniq.psi-header) ----------
+    // Header is inserted automatically the first time a new .cpp/.hpp is saved.
+    // Manual insert: Ctrl+Alt+H twice.
+    "psi-header.config": {
+        "forceToTop": true,
+        "blankLinesAfter": 1,
+        "author": "Sebastiano-Florin Bonta",
+        "authorEmail": "bonta.florin@icloud.com",
+        "license": "GPL-3.0-or-later"
+    },
+    "psi-header.changes-tracking": {
+        "isActive": true,
+        "autoHeader": "autoSave",
+        "include": ["cpp", "c"],
+        "exclude": ["json", "jsonc", "markdown", "cmake", "plaintext"],
+        "excludeGlob": ["**/CMakeLists.txt", "**/build/**"]
+    },
+    "psi-header.lang-config": [
+        {
+            "language": "cpp",
+            "begin": "/*",
+            "prefix": " * ",
+            "end": " */"
+        },
+        {
+            "language": "c",
+            "mapTo": "cpp"
+        }
+    ],
+    "psi-header.templates": [
+        {
+            "language": "cpp",
+            "template": [
+                "Copyright (C) <<year>> <<author>>",
+                "",
+                "This file is part of Chess.",
+                "",
+                "Chess is free software: you can redistribute it and/or modify",
+                "it under the terms of the GNU General Public License as published by",
+                "the Free Software Foundation, either version 3 of the License, or",
+                "(at your option) any later version.",
+                "",
+                "Chess is distributed in the hope that it will be useful,",
+                "but WITHOUT ANY WARRANTY; without even the implied warranty of",
+                "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the",
+                "GNU General Public License for more details.",
+                "",
+                "You should have received a copy of the GNU General Public License",
+                "along with Chess.  If not, see <https://www.gnu.org/licenses/>."
+            ]
+        },
+        {
+            "language": "c",
+            "mapTo": "cpp"
+        }
+    ]
+}
