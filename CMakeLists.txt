@@ -21,4 +21,5 @@ add_library(chess_core STATIC
     src/core/Move.cpp
     src/core/Pieces.cpp
     src/core/Board.cpp
+    src/core/Game.cpp
 )
