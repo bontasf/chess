@@ -23,3 +23,9 @@ add_library(chess_core STATIC
     src/core/Board.cpp
     src/core/Game.cpp
 )
+
+# The tests.
+enable_testing()
+add_executable(chess_tests tests/tests.cpp)
+target_link_libraries(chess_tests chess_core)
+add_test(NAME chess_tests COMMAND chess_tests)
