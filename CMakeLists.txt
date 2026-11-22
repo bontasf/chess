@@ -24,6 +24,14 @@ add_library(chess_core STATIC
     src/core/Game.cpp
 )
 
+# The server (a console program).
+add_executable(chess_server
+    src/server/main.cpp
+    src/server/Server.cpp
+    src/net/Connection.cpp
+)
+target_link_libraries(chess_server chess_core ws2_32)
+
 # The tests.
 enable_testing()
 add_executable(chess_tests tests/tests.cpp)
