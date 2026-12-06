@@ -1,0 +1,42 @@
+/*
+ * Copyright (C) 2026 Sebastiano-Florin Bonta
+ *
+ * This file is part of Chess.
+ *
+ * Chess is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * Chess is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with Chess.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+/* manifest + online dialog */
+
+#include <windows.h>
+#include "resource.h"
+
+/* modern look (1 = app manifest, 24 = RT_MANIFEST) */
+1 24 "app.manifest"
+
+IDD_ONLINE DIALOGEX 0, 0, 230, 122
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Play online"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Server address (IP or computer name):", -1, 10, 10, 150, 9
+    EDITTEXT        IDC_SERVER, 10, 21, 150, 13, ES_AUTOHSCROLL
+    LTEXT           "Port:", -1, 170, 10, 50, 9
+    EDITTEXT        IDC_PORT, 170, 21, 50, 13, ES_NUMBER
+    LTEXT           "Your name:", -1, 10, 44, 150, 9
+    EDITTEXT        IDC_NAME, 10, 55, 210, 13, ES_AUTOHSCROLL
+    LTEXT           "The game starts when the second player joins the server.", -1, 10, 76, 210, 9
+    DEFPUSHBUTTON   "Connect", IDOK, 114, 100, 50, 14
+    PUSHBUTTON      "Cancel", IDCANCEL, 170, 100, 50, 14
+END
